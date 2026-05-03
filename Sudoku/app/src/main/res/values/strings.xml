@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sudoku</string>
+    <string name="title_main">SUDOKU</string>
+    <string name="subtitle_main">Challenge Your Mind</string>
+    <string name="btn_6x6">6 × 6</string>
+    <string name="btn_9x9">9 × 9</string>
+    <string name="btn_12x12">12 × 12</string>
+    <string name="easy">Easy</string>
+    <string name="hard">Hard</string>
+    <string name="hint">💡 Hint</string>
+    <string name="undo">↩ Undo</string>
+    <string name="new_game">New Game</string>
+    <string name="win_title">You Won!</string>
+    <string name="win_subtitle">Brilliant Solve!</string>
+    <string name="play_again">Play Again</string>
+    <string name="main_menu">Main Menu</string>
+    <string name="timer_label">Time</string>
+    <string name="mistakes_label">Mistakes</string>
+    <string name="hints_used">Hints Used</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M54,54m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"/>
+
+    <!-- 3x3 Sudoku grid lines -->
+    <!-- Vertical lines -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M38,28 L38,80"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M54,28 L54,80"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M70,28 L70,80"/>
+
+    <!-- Horizontal lines -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M28,38 L80,38"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M28,54 L80,54"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M28,70 L80,70"/>
+
+    <!-- Outer border -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M28,28 L80,28 L80,80 L28,80 Z"/>
+
+    <!-- Some filled cells for effect -->
+    <path android:fillColor="#FFD700"
+        android:pathData="M55,29 L79,29 L79,37 L55,37 Z"/>
+    <path android:fillColor="#00BCD4"
+        android:pathData="M29,55 L53,55 L53,63 L29,63 Z"/>
+    <path android:fillColor="#FF9800"
+        android:pathData="M55,71 L79,71 L79,79 L55,79 Z"/>
+
+</vector>

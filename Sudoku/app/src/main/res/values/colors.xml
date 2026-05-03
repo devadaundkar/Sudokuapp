@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0D0D1A</color>
+    <color name="bg_card">#1A1A2E</color>
+    <color name="bg_surface">#16213E</color>
+    <color name="accent_primary">#7C4DFF</color>
+    <color name="accent_secondary">#00BCD4</color>
+    <color name="accent_gold">#FFD700</color>
+    <color name="cell_normal">#1E1E3A</color>
+    <color name="cell_selected">#3D2B8A</color>
+    <color name="cell_highlight">#2A2A50</color>
+    <color name="cell_prefilled">#252545</color>
+    <color name="cell_error">#5C1A1A</color>
+    <color name="cell_hint">#1A3A2A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0CC</color>
+    <color name="text_hint">#00E5FF</color>
+    <color name="text_error">#FF5252</color>
+    <color name="text_prefilled">#9E9EC8</color>
+    <color name="border_normal">#2A2A4A</color>
+    <color name="border_box">#7C4DFF</color>
+    <color name="btn_hint">#00BCD4</color>
+    <color name="btn_undo">#FF9800</color>
+    <color name="btn_timer">#4CAF50</color>
+    <color name="win_bg_start">#0D0D1A</color>
+    <color name="win_bg_end">#1A0A3A</color>
+    <color name="transparent">#00000000</color>
+</resources>
